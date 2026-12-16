@@ -58,5 +58,6 @@ First release published from GitHub Actions via npm trusted publishing (OIDC) wi
 
 - Link handling is JavaScript-side only. The plugin does not intercept links natively; apps pass URLs to `shouldProcess` and `fetchLinkData` themselves.
 - The web platform is not supported.
-- The iOS bridge has been compiled with Xcode 27.2 for the iOS 27.2 simulator (Capacitor 8 with Swift Package Manager and Capacitor 7 with CocoaPods). Device tests are still pending.
-- Device-level end-to-end tests are pending: deferred links, Universal Links / App Links, and cold and warm start.
+- The iOS bridge has been compiled with Xcode 27.2 for the iOS 27.2 simulator (Capacitor 8 with Swift Package Manager and Capacitor 7 with CocoaPods). Device tests are only partly done (see below).
+- On 2026-11-10 the plugin was tested on a physical iPhone 13 Pro Max: it started, custom-scheme links worked, and links delivered to the app were handled on cold and warm start. A deferred link was received, but not from a clean first install. A Universal Link tapped in Safari stayed in Safari because the staging association file (AASA) listed the wrong team; the file was fixed the same day, but no Safari tap after the fix has been recorded. Android was only tested on an emulator, where deferred links cannot work.
+- Still open: Universal Links tapped in Safari (after the association-file fix), a deferred link from a clean first install, Android App Links on a physical device, and Android deferred links on a physical device.
