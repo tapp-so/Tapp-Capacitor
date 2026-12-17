@@ -7,8 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Bumped the iOS `Tapp` pin from `1.1.24` to `1.1.25` for Swift Package Manager and CocoaPods. `Tapp-Networking` remains pinned at `1.1.7`.
+- CocoaPods only: `Tapp` `1.1.25` is published only to the `tapp-so/Specs` repo. Apps must add `source 'https://github.com/tapp-so/Specs.git'` followed by `source 'https://cdn.cocoapods.org/'` to their Podfile. Swift Package Manager apps need no change.
+
 ### Fixed
 
+- iOS: `Tapp.shouldProcess` and `fetchLinkData` apply the same check under an MMP affiliate.
+- iOS: Deferred link data is stored even when no delegate is set, so `fetchOriginLinkData` can return it.
 - Example app disables Capacitor bridge logging (`loggingBehavior: 'none'`); README logging guidance corrected.
 - Example app handles the Android cold-start launch URL only once during startup.
 
