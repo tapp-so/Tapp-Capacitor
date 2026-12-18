@@ -69,6 +69,15 @@ The plugin supports both Swift Package Manager (SPM) and CocoaPods:
 
 SPM is the default for new Capacitor 8 apps and is the recommended path. The CocoaPods trunk becomes read-only on 2 December 2026, so prefer SPM for new integrations and when you upgrade an existing app.
 
+With CocoaPods, add the Tapp specs source at the top of `ios/App/Podfile`, before the CocoaPods CDN:
+
+```ruby
+source 'https://github.com/tapp-so/Specs.git'   # must come first
+source 'https://cdn.cocoapods.org/'
+```
+
+CocoaPods trunk is read-only since December 2026, so `Tapp` `1.1.25` and later are published only to [tapp-so/Specs](https://github.com/tapp-so/Specs). Both lines are required, in this order: once a Podfile declares any source, CocoaPods stops adding its default one.
+
 ### Android
 
 The Tapp Android SDK is published through JitPack. Add JitPack to the repositories used by your app. In `android/build.gradle`:
@@ -93,7 +102,7 @@ The plugin pins these native SDK versions:
 
 | Platform | Dependency | Version | Pin |
 |---|---|---|---|
-| iOS | `Tapp` | 1.1.24 | SPM `exact: "1.1.24"`; CocoaPods `= 1.1.24` |
+| iOS | `Tapp` | 1.1.25 | SPM `exact: "1.1.25"`; CocoaPods `= 1.1.25` |
 | iOS | `Tapp-Networking` | 1.1.7 | SPM `exact: "1.1.7"`; CocoaPods `= 1.1.7` |
 | Android | `com.github.Tapp-so.Tapp-Android:Tapp-Native` | 1.1.6 | Gradle `implementation` |
 
