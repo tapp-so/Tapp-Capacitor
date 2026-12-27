@@ -102,8 +102,8 @@ The plugin pins these native SDK versions:
 
 | Platform | Dependency | Version | Pin |
 |---|---|---|---|
-| iOS | `Tapp` | 1.1.25 | SPM `exact: "1.1.25"`; CocoaPods `= 1.1.25` |
-| iOS | `Tapp-Networking` | 1.1.7 | SPM `exact: "1.1.7"`; CocoaPods `= 1.1.7` |
+| iOS | `Tapp` | 1.1.26 | SPM `exact: "1.1.26"`; CocoaPods `= 1.1.26` |
+| iOS | `Tapp-Networking` | 1.1.8 | SPM `exact: "1.1.8"`; CocoaPods `= 1.1.8` |
 | Android | `com.github.Tapp-so.Tapp-Android:Tapp-Native` | 1.1.6 | Gradle `implementation` |
 
 ## Quick start
