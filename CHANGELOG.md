@@ -5,12 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.0-alpha.3] - 2026-12-28
 
 ### Changed
 
 - Bumped the iOS `Tapp` pin from `1.1.24` to `1.1.26` and the `Tapp-Networking` pin from `1.1.7` to `1.1.8` for Swift Package Manager and CocoaPods. These native versions give SDK errors readable descriptions, for example when Tapp rejects the credentials (HTTP 401).
-- CocoaPods only: `Tapp` `1.1.25` is published only to the `tapp-so/Specs` repo. Apps must add `source 'https://github.com/tapp-so/Specs.git'` followed by `source 'https://cdn.cocoapods.org/'` to their Podfile. Swift Package Manager apps need no change.
+- CocoaPods only: `Tapp` `1.1.25` and later are published only to the `tapp-so/Specs` repo. Apps must add `source 'https://github.com/tapp-so/Specs.git'` followed by `source 'https://cdn.cocoapods.org/'` to their Podfile. Swift Package Manager apps need no change.
 
 ### Fixed
 
